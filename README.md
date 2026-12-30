@@ -4,7 +4,7 @@
 
 ## Screenshots 
 <details>
-  <summary>Click to view screenshots</summary>
+  <summary>Click to View Screenshots</summary>
   <br>
   <img src="pfdver1.png" alt="Screen 1" width="500" />
 </details>
